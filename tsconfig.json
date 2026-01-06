@@ -1,5 +1,5 @@
 {
-  "extends": "@tsconfig/node20/tsconfig.json",
+  "extends": "@tsconfig/node22/tsconfig.json",
   "compileOnSave": true,
   "include": ["./src/**/*.ts"],
   "compilerOptions": {
@@ -8,6 +8,7 @@
     "noEmitOnError": true,
     "outDir": "./dist",
     "rootDir": "./src",
-    "target": "es6"
+    "target": "es6",
+    "lib": ["DOM"]
   }
 }
